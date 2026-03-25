@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Open Videos</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    text-align: center;
+    color: white;
+}
+
+h2{
+    margin-top: 30px;
+}
+
+#searchBar{
+    padding:10px;
+    width:340px;
+    border-radius:20px;
+    border:none;
+    margin:15px;
+    font-size:16px;
+}
+
+button{
+    background: #ff4b5c;
+    border: none;
+    color: white;
+    padding: 12px 25px;
+    margin: 8px;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 320px;
+}
+
+button:hover{
+    background: #ff1e38;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Music</h2>
+
+<input type="text" id="searchBar" onkeyup="searchVideos()" placeholder="Search for a song...">
+
+<br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/dQw4w9WgXcQ')">Never Gonna Give You Up</button><br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/4fndeDfaWCg')">I Want It That Way</button><br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/zjumtUhhGrg')">Smooth Criminal</button><br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/DN0G0Lbj6os')">Opilite</button><br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/Oa_RSwwpPaA')">Beautiful Things</button><br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/KrsqPE9SMxo')">Love Story</button><br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/wuO9I8oGI_Y')">All Too Well</button><br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/9HKgOxjVcis')">I Don't Want To Miss A Thing</button><br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/RmUWWVZw28E')">All I Want For Christmas Is You</button><br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/6L_gHxt4tXM')">Mystical Magical</button><br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/-aZXKvm32JI')">I Will Always Love You</button><br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/p79GmLNLMrY')">My Heart Will Go On</button><br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/MqazV4hbu8E')">Can't Help Falling In Love With You</button><br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/cNGjD0VG4R8')">Perfect</button><br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/oKWPYxXkAS0')">I Want to Dance with Somebody</button><br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/3qiMJt-JBb4')">Dancing Queen</button><br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/Z4A9ZZo_rAE')">Shake It Off</button><br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/QfgJQUiQFes')">All of Me</button><br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/SlWBJ7MTV8M')">Shallow</button><br>
+
+<button onclick="openVideo('https://www.youtube.com/embed/_qDML_BCju8')">Eye of The Tiger</button><br>
+
+<button onclick="openVideo('https://youtube.com/embed/ioE_O7Lm0I4?si=qk7o5gGGgS2kpxbJ')">Rocky Theme</button><br>
+
+<button onclick="openVideo('https://youtube.com/embed/kYJVIoy_Xp4')">Fearless</button><br>
+
+<button onclick="openVideo('https://youtube.com/embed/9nsPfZd2qKs')">Speak Now</button><br>
+
+<button onclick="openVideo('https://youtube.com/embed/vA2Lc9c3qN0?si=L4W_bQL47be8hZHo')">Party In The USA</button><br>
+
+<button onclick="openVideo('https://youtube.com/embed/brMTMQ2adMU?si=15EXngL777Q46EcX')">Getaway Car</button><br>
+
+<script>
+
+function openVideo(url){
+  window.open(url, "_blank");
+}
+
+function searchVideos(){
+  let input = document.getElementById("searchBar");
+  let filter = input.value.toLowerCase();
+  let buttons = document.getElementsByTagName("button");
+
+  for(let i=0;i<buttons.length;i++){
+    let txt = buttons[i].textContent || buttons[i].innerText;
+    if(txt.toLowerCase().indexOf(filter) > -1){
+      buttons[i].style.display = "";
+    } else {
+      buttons[i].style.display = "none";
+    }
+  }
+}
+
+</script>
+
+</body>
+</html>
